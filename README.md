@@ -7,6 +7,10 @@
 - [driftwatch](https://github.com/xapqrt/driftwatch): runtime-evidence monitor for AI agents that hide sabotage across multiple PRs, built and evaluated against a released AI-control paper
 - [kvfuzz](https://github.com/xapqrt/kvfuzz): differential, stateful fuzzer for KV-cache bugs in local LLM inference engines (vllm-metal, llama-server, mlx-lm)
 - [covert-arena](https://github.com/xapqrt/covert-arena): two isolated agents, no shared protocol, trying to exfiltrate a key over a CPU-contention side channel while an eBPF warden fights back
+- [provslice](https://github.com/xapqrt/provslice): zero-LLM execution-lineage graph for multi-agent coding agents: a hash-chained provenance DAG on the host routes cross-boundary forensic context to fast blocking monitors
+- [modelwatch](https://github.com/xapqrt/modelwatch): tells you which LLM an API endpoint actually serves, via single-token behavioral fingerprinting (JS divergence), no logits or weights needed
+- [voicebreak](https://github.com/xapqrt/voicebreak): red-team bench for ASR-fronted voice agents, built from free parts (piper tts, faster-whisper, openai-compatible brain) and run end to end on a plain cpu vm
+- [incident-evals](https://github.com/xapqrt/incident-evals): small, open, compute-light replications of the failure shapes in openai's public misalignment reports, scored by deterministic ground truth
 
 ## math
 
